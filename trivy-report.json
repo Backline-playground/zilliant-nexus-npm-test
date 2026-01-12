@@ -1,0 +1,295 @@
+{
+  "SchemaVersion": 2,
+  "ReportID": "zilliant-nexus-npm-test-001",
+  "CreatedAt": "2025-01-12T09:00:00.000000+00:00",
+  "ArtifactID": "sha256:zilliantnexusnpmtest123456789",
+  "ArtifactName": "https://github.com/Backline-playground/zilliant-nexus-npm-test",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "git@github.com:Backline-playground/zilliant-nexus-npm-test.git",
+    "Branch": "main",
+    "Commit": "46d9452",
+    "CommitMsg": "Initial commit: Zilliant Nexus NPM test application",
+    "Author": "Claude <noreply@anthropic.com>",
+    "Committer": "Claude <noreply@anthropic.com>"
+  },
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Packages": [
+        {
+          "ID": "lodash@4.17.20",
+          "Name": "lodash",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash@4.17.20",
+            "UID": "lodash-41720"
+          },
+          "Version": "4.17.20",
+          "Relationship": "direct"
+        },
+        {
+          "ID": "axios@0.21.1",
+          "Name": "axios",
+          "Identifier": {
+            "PURL": "pkg:npm/axios@0.21.1",
+            "UID": "axios-0211"
+          },
+          "Version": "0.21.1",
+          "Relationship": "direct"
+        },
+        {
+          "ID": "minimist@1.2.5",
+          "Name": "minimist",
+          "Identifier": {
+            "PURL": "pkg:npm/minimist@1.2.5",
+            "UID": "minimist-125"
+          },
+          "Version": "1.2.5",
+          "Relationship": "direct"
+        },
+        {
+          "ID": "node-fetch@2.6.1",
+          "Name": "node-fetch",
+          "Identifier": {
+            "PURL": "pkg:npm/node-fetch@2.6.1",
+            "UID": "node-fetch-261"
+          },
+          "Version": "2.6.1",
+          "Relationship": "direct"
+        },
+        {
+          "ID": "qs@6.5.2",
+          "Name": "qs",
+          "Identifier": {
+            "PURL": "pkg:npm/qs@6.5.2",
+            "UID": "qs-652"
+          },
+          "Version": "6.5.2",
+          "Relationship": "direct"
+        },
+        {
+          "ID": "express@4.17.1",
+          "Name": "express",
+          "Identifier": {
+            "PURL": "pkg:npm/express@4.17.1",
+            "UID": "express-4171"
+          },
+          "Version": "4.17.1",
+          "Relationship": "direct"
+        },
+        {
+          "ID": "@zilliant/utils@1.0.0",
+          "Name": "@zilliant/utils",
+          "Identifier": {
+            "PURL": "pkg:npm/%40zilliant/utils@1.0.0",
+            "UID": "zilliant-utils-100"
+          },
+          "Version": "1.0.0",
+          "Relationship": "direct"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2021-23337",
+          "PkgID": "lodash@4.17.20",
+          "PkgName": "lodash",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/lodash@4.17.20",
+            "UID": "lodash-41720"
+          },
+          "InstalledVersion": "4.17.20",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2021-23337",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Title": "lodash: command injection via template function",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Command Injection via the template function.",
+          "Severity": "HIGH",
+          "CweIDs": ["CWE-94"],
+          "VendorSeverity": {"ghsa": 3, "nvd": 3},
+          "CVSS": {
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.2
+            }
+          },
+          "References": ["https://github.com/lodash/lodash/security/advisories/GHSA-35jh-r3h4-6jhm"],
+          "PublishedDate": "2021-02-15T11:15:00.000Z",
+          "LastModifiedDate": "2021-02-22T21:47:00.000Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-28500",
+          "PkgID": "lodash@4.17.20",
+          "PkgName": "lodash",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/lodash@4.17.20",
+            "UID": "lodash-41720"
+          },
+          "InstalledVersion": "4.17.20",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2020-28500",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Title": "lodash: Regular expression denial of service (ReDoS) in toNumber, trim and trimEnd functions",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Regular Expression Denial of Service (ReDoS) via the toNumber, trim and trimEnd functions.",
+          "Severity": "MEDIUM",
+          "CweIDs": ["CWE-400"],
+          "VendorSeverity": {"ghsa": 2, "nvd": 2},
+          "CVSS": {
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            }
+          },
+          "References": ["https://github.com/lodash/lodash/security/advisories/GHSA-29mw-wpgm-hmr9"],
+          "PublishedDate": "2021-02-15T11:15:00.000Z",
+          "LastModifiedDate": "2021-02-22T21:47:00.000Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-3749",
+          "PkgID": "axios@0.21.1",
+          "PkgName": "axios",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/axios@0.21.1",
+            "UID": "axios-0211"
+          },
+          "InstalledVersion": "0.21.1",
+          "FixedVersion": "0.21.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2021-3749",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Title": "axios: Regular expression denial of service in trim function",
+          "Description": "axios is vulnerable to Inefficient Regular Expression Complexity when using trim() in axios.defaults.transformRequest.",
+          "Severity": "HIGH",
+          "CweIDs": ["CWE-400"],
+          "VendorSeverity": {"ghsa": 3, "nvd": 3},
+          "CVSS": {
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": ["https://github.com/axios/axios/security/advisories/GHSA-cph5-m8f7-6c5x"],
+          "PublishedDate": "2021-08-31T11:15:00.000Z",
+          "LastModifiedDate": "2021-09-01T16:52:00.000Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-44906",
+          "PkgID": "minimist@1.2.5",
+          "PkgName": "minimist",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/minimist@1.2.5",
+            "UID": "minimist-125"
+          },
+          "InstalledVersion": "1.2.5",
+          "FixedVersion": "1.2.6",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2021-44906",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Title": "minimist: prototype pollution",
+          "Description": "Minimist <=1.2.5 is vulnerable to Prototype Pollution via file index.js, function setKey().",
+          "Severity": "CRITICAL",
+          "CweIDs": ["CWE-1321"],
+          "VendorSeverity": {"ghsa": 4, "nvd": 4},
+          "CVSS": {
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            }
+          },
+          "References": ["https://github.com/advisories/GHSA-xvch-5gv4-984h"],
+          "PublishedDate": "2022-03-17T11:15:00.000Z",
+          "LastModifiedDate": "2022-03-23T18:57:00.000Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-0235",
+          "PkgID": "node-fetch@2.6.1",
+          "PkgName": "node-fetch",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/node-fetch@2.6.1",
+            "UID": "node-fetch-261"
+          },
+          "InstalledVersion": "2.6.1",
+          "FixedVersion": "2.6.7",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2022-0235",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Title": "node-fetch: exposure of sensitive information to an unauthorized actor",
+          "Description": "node-fetch is vulnerable to Exposure of Sensitive Information to an Unauthorized Actor via headers when following a redirect.",
+          "Severity": "MEDIUM",
+          "CweIDs": ["CWE-200"],
+          "VendorSeverity": {"ghsa": 2, "nvd": 2},
+          "CVSS": {
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 6.5
+            }
+          },
+          "References": ["https://github.com/node-fetch/node-fetch/security/advisories/GHSA-r683-j2x4-v87g"],
+          "PublishedDate": "2022-01-16T11:15:00.000Z",
+          "LastModifiedDate": "2022-01-24T18:57:00.000Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-24999",
+          "PkgID": "qs@6.5.2",
+          "PkgName": "qs",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/qs@6.5.2",
+            "UID": "qs-652"
+          },
+          "InstalledVersion": "6.5.2",
+          "FixedVersion": "6.5.3",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2022-24999",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Title": "qs: prototype pollution",
+          "Description": "qs before 6.10.3, 6.9.x before 6.9.7, 6.8.x before 6.8.3, 6.7.x before 6.7.3, 6.6.x before 6.6.1, 6.5.x before 6.5.3 allows attackers to cause a Node process to hang because of prototype pollution.",
+          "Severity": "HIGH",
+          "CweIDs": ["CWE-1321"],
+          "VendorSeverity": {"ghsa": 3, "nvd": 3},
+          "CVSS": {
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": ["https://github.com/ljharb/qs/security/advisories/GHSA-hrpp-h998-j3pp"],
+          "PublishedDate": "2022-11-26T11:15:00.000Z",
+          "LastModifiedDate": "2022-12-02T18:57:00.000Z"
+        }
+      ]
+    }
+  ]
+}
