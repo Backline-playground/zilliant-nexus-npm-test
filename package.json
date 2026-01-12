@@ -1,0 +1,22 @@
+{
+  "name": "zilliant-nexus-npm-test",
+  "version": "1.0.0",
+  "description": "Test application for Nexus NPM integration with Backline",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"No tests\" && exit 0"
+  },
+  "keywords": ["zilliant", "nexus", "test"],
+  "author": "Zilliant",
+  "license": "MIT",
+  "dependencies": {
+    "@zilliant/utils": "1.0.0",
+    "express": "4.17.1",
+    "lodash": "4.17.20",
+    "axios": "0.21.1",
+    "minimist": "1.2.5",
+    "node-fetch": "2.6.1",
+    "qs": "6.5.2"
+  }
+}
